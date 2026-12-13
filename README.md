@@ -3,6 +3,7 @@
 ## 📋 Vue d'ensemble
 
 **SpringLuck** est une application backend de casino en ligne développée avec Spring Boot 3.5.6 et Java 21. Le projet suit une **architecture hexagonale** (ports & adapters) pour assurer une séparation claire entre la logique métier et les détails techniques.
+Réalisée dans le cadre d'un projet Académique. 
 
 ### Technologies principales
 
